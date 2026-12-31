@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Add a free Leave us a Google review button to your website. Paste your review link, copy the HTML and CSS, and you're done.">
+  <title>Free Google review button for your website | Tokino</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f6f8fc; color: #17263d; font: 16px/1.6 system-ui, sans-serif; }
+    main { max-width: 850px; margin: auto; padding: 38px 24px 48px; }
+    a { color: #185abc; text-underline-offset: 3px; }
+    .brand { font-weight: 750; text-decoration: none; letter-spacing: -.5px; font-size: 22px; }
+    .eyebrow { margin: 34px 0 10px; color: #526071; font-size: 13px; font-weight: 650; text-transform: uppercase; letter-spacing: 1.4px; }
+    h1 { font-size: clamp(32px, 6vw, 48px); line-height: 1.12; letter-spacing: -1.7px; max-width: 700px; margin: 0 0 18px; }
+    .intro { max-width: 640px; font-size: 18px; margin: 0 0 28px; color: #46546a; }
+    .panel { background: #fff; border: 1px solid #d9e0eb; border-radius: 18px; padding: 26px; margin: 20px 0; }
+    h2 { font-size: 19px; margin: 0 0 16px; }
+    label { display: block; font-weight: 650; margin-bottom: 8px; }
+    input, textarea { width: 100%; border: 1px solid #a5b1c2; border-radius: 9px; padding: 12px; font: inherit; color: #17263d; background: #fff; }
+    input:focus-visible, textarea:focus-visible, button:focus-visible { outline: 3px solid #185abc; outline-offset: 3px; }
+    .hint { color: #526071; font-size: 14px; margin: 8px 0 0; }
+    .preview { min-height: 146px; display: flex; align-items: center; justify-content: center; padding: 25px 0 0; }
+    textarea { resize: vertical; min-height: 225px; font: 12px/1.6 ui-monospace, monospace; }
+    .actions { display: flex; align-items: center; flex-wrap: wrap; gap: 14px; margin-top: 14px; }
+    button { padding: 11px 20px; border: 0; border-radius: 9px; background: #17263d; color: #fff; font: 650 15px/1.5 system-ui, sans-serif; cursor: pointer; }
+    .notes, footer { font-size: 14px; color: #526071; }
+    footer { display: flex; flex-wrap: wrap; gap: 20px; padding-top: 12px; }
+    @media (max-width: 480px) { main { padding: 24px 18px 36px; } .panel { padding: 20px 16px; } }
+  </style>
+</head>
+<body>
+<main>
+  <a class="brand" href="https://tokino.ai/google-review-link?utm_source=embed">Tokino</a>
+  <p class="eyebrow">Free website snippet</p>
+  <h1>Make it easy to leave you a Google review.</h1>
+  <p class="intro">Paste your review link. Copy the button onto your website. Every customer gets the same invitation to share their experience.</p>
+  <section class="panel" aria-labelledby="step-one">
+    <h2 id="step-one">1. Add your Google review link</h2>
+    <label for="review-url">Your review link</label>
+    <input id="review-url" type="url" placeholder="https://g.page/r/your-business/review" autocomplete="off" spellcheck="false" aria-describedby="link-help">
+    <p class="hint" id="link-help">Need your link? <a href="https://tokino.ai/google-review-link?utm_source=embed" target="_blank" rel="noopener">Find your Google review link</a>.</p>
+    <div class="preview" aria-label="Your review button preview">
+<style>
+  .tk-review { display: inline-flex; flex-direction: column; align-items: center; gap: 10px; font-family: system-ui, sans-serif; }
+  .tk-review__button { display: inline-block; box-sizing: border-box; padding: 15px 22px; border: 2px solid transparent; border-radius: 12px; background: #185abc; color: #fff; font-size: 16px; font-weight: 650; line-height: 1.4; text-align: center; text-decoration: none; }
+  .tk-review__button:hover { background: #12448f; color: #fff; }
+  .tk-review a:focus-visible { outline: 3px solid #185abc; outline-offset: 4px; }
+  .tk-review__credit { color: #526071; font-size: 12px; line-height: 1.5; text-decoration: underline; text-underline-offset: 3px; }
+</style>
+<div class="tk-review">
+  <a class="tk-review__button" id="preview-button" href="#review-url" rel="noopener">Leave us a Google review</a>
+  <a class="tk-review__credit" href="https://tokino.ai/google-review-link?utm_source=embed" target="_blank" rel="noopener">Button by Tokino</a>
+</div>
+
+    </div>
+  </section>
+  <section class="panel" aria-labelledby="step-two">
+    <h2 id="step-two">2. Copy the button to your website</h2>
+    <p class="hint" style="margin: -6px 0 14px">Paste this into a custom HTML block on your site.</p>
+    <textarea id="snippet" aria-label="HTML and CSS to copy" readonly spellcheck="false">&lt;style&gt;
+  .tk-review { display: inline-flex; flex-direction: column; align-items: center; gap: 10px; font-family: system-ui, sans-serif; }
+  .tk-review__button { display: inline-block; box-sizing: border-box; padding: 15px 22px; border: 2px solid transparent; border-radius: 12px; background: #185abc; color: #fff; font-size: 16px; font-weight: 650; line-height: 1.4; text-align: center; text-decoration: none; }
+  .tk-review__button:hover { background: #12448f; color: #fff; }
+  .tk-review a:focus-visible { outline: 3px solid #185abc; outline-offset: 4px; }
+  .tk-review__credit { color: #526071; font-size: 12px; line-height: 1.5; text-decoration: underline; text-underline-offset: 3px; }
+&lt;/style&gt;
+&lt;div class="tk-review"&gt;
+  &lt;a class="tk-review__button" href="YOUR_GOOGLE_REVIEW_LINK" target="_blank" rel="noopener"&gt;Leave us a Google review&lt;/a&gt;
+  &lt;a class="tk-review__credit" href="https://tokino.ai/google-review-link?utm_source=embed" target="_blank" rel="noopener"&gt;Button by Tokino&lt;/a&gt;
+&lt;/div&gt;
+</textarea>
+    <div class="actions"><button id="copy" type="button">Copy HTML</button><span id="copy-status" role="status"></span></div>
+  </section>
+  <p class="notes">Plain HTML and CSS. No tracking script, cookies, external fonts, or signup. You can remove the small “Button by Tokino” credit.</p>
+  <footer><a href="https://github.com/b48293920-boop/google-review-button">Source &amp; instructions</a><a href="./snippet.html" download>Download the snippet</a></footer>
+</main>
+<script>
+  const input = document.querySelector('#review-url');
+  const output = document.querySelector('#snippet');
+  const preview = document.querySelector('#preview-button');
+  const status = document.querySelector('#copy-status');
+  const template = output.value;
+  const escapeAttribute = value => value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+  input.addEventListener('input', () => {
+    const link = input.value.trim();
+    output.value = template.replace('YOUR_GOOGLE_REVIEW_LINK', escapeAttribute(link || 'YOUR_GOOGLE_REVIEW_LINK'));
+    preview.setAttribute('href', link || '#review-url');
+    if (link) preview.setAttribute('target', '_blank');
+    else preview.removeAttribute('target');
+    status.textContent = '';
+  });
+  preview.addEventListener('click', event => {
+    if (!input.value.trim()) { event.preventDefault(); input.focus(); }
+  });
+  document.querySelector('#copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(output.value); status.textContent = 'Copied. Paste it into your site’s HTML block.'; }
+    catch { output.focus(); output.select(); status.textContent = 'HTML selected. Copy it with your device’s copy command.'; }
+  });
+</script>
+</body>
+</html>
