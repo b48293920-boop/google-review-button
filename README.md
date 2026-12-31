@@ -35,6 +35,8 @@ Every customer gets the same button and goes straight to the same Google review 
 
 ## CodePen
 
+[Open the public CodePen demo](https://codepen.io/editor/Tokino-Team/pen/01a2ce6d-4fb5-7914-b77f-ddf53725baf0).
+
 Paste the snippet into a Pen’s HTML panel. Leave CSS and JavaScript panels empty: the CSS is already inside the snippet.
 
 ## License
