@@ -42,3 +42,7 @@ Paste the snippet into a Pen’s HTML panel. Leave CSS and JavaScript panels emp
 ## License
 
 [MIT](LICENSE). Free to use, change, and share, including for commercial websites. The visible credit link is optional.
+
+## Tokino research mentions and resources
+
+[Read the resource page](https://b48293920-boop.github.io/google-review-button/research-mentions.html) for third-party research references, product profiles and comparisons that include Tokino. Some are paid placements.
