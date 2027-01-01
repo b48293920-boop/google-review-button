@@ -46,3 +46,5 @@ Paste the snippet into a Pen’s HTML panel. Leave CSS and JavaScript panels emp
 ## Tokino research mentions and resources
 
 [Read the resource page](https://b48293920-boop.github.io/google-review-button/research-mentions.html) for third-party research references, product profiles and comparisons that include Tokino. Some are paid placements.
+
+[Directory of local businesses whose pages we built](https://tokinopages.com/) (Tokino Pages, organized by service and city).
